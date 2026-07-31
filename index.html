@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ferestilismo</title>
+    <link rel="stylesheet" href="style.css">
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+</head>
+<body>
+   <header>
+        <h1><strong>Ferestilismo</strong></h1>
+        <nav>
+            <ul>
+                <li><a href="#sobre-mi">Sobre mí</a></li>
+                <li><a href="#intereses">Intereses</a></li>
+                <li><a href="#habilidades">Mis Habilidades</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+   </header>
+   <main>
+        <section id="sobre-mi">
+            <h2>Estilismo Profesional</h2>
+            <div class="profile-row">
+                <div class="profile-photo">
+                    <img src="fp.jpeg" alt="Foto de Perfil">
+                    <dl>
+                        <dt>2025 - presente</dt>
+                        <dd></dd>
+                    </dl>
+                    <p>LATAM <strong>Los Angeles</strong></p>
+                </div>
+                <div class="about">
+                    <h3>Sobre Mí</h3>
+                    <p>Me llamo Fernanda y soy una estilista profesional con experiencia en el área de cuidado y diseño capilar. Me especializo en tratamientos de hidratación profunda, reconstrucción y protocolos de reparación para cabello dañado; además trabajo técnicas de color como balayage, degradados y correcciones complejas, siempre priorizando la salud del cabello.</p>
+                    <p>Realizo diagnósticos personalizados para cada cliente, selecciono productos profesionales adecuados y diseño rutinas de mantenimiento para prolongar y proteger los resultados. Me apasiona formarme continuamente en nuevas técnicas y compartir consejos prácticos para el cuidado diario. Fuera del salón disfruto experimentando con fórmulas naturales que puedan complementar los tratamientos profesionales.</p>
+                </div>
+            </div>
+        </section>
+
+        <hr>
+
+        <section id="habilidades">
+            <h3>Mis Habilidades</h3>
+            <div class="skills-accordion">
+                <div class="skill-item">
+                    <button class="skill-button" onclick="toggleSkill(this)">
+                        <span class="skill-number">1.</span>
+                        <span class="skill-title">TRATAMIENTOS CAPILARES</span>
+                        <span class="skill-toggle">+</span>
+                    </button>
+                    <div class="skill-content">
+                        <ul>
+                            <li>Hidratación profunda</li>
+                            <li>Nutrición y reparación</li>
+                            <li>Botox capilar</li>
+                            <li>Detox y limpieza de cuero cabelludo</li>
+                            <li>Sellado de puntas</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="skill-item">
+                    <button class="skill-button" onclick="toggleSkill(this)">
+                        <span class="skill-number">2.</span>
+                        <span class="skill-title">COLOR Y LUCES</span>
+                        <span class="skill-toggle">+</span>
+                    </button>
+                    <div class="skill-content">
+                        <ul>
+                            <li>Tinturas profesionales</li>
+                            <li>Visos y mechas</li>
+                            <li>Balayage y degradados</li>
+                            <li>Baños de color y brillo</li>
+                            <li>Corrección de color</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="skill-item">
+                    <button class="skill-button" onclick="toggleSkill(this)">
+                        <span class="skill-number">3.</span>
+                        <span class="skill-title">ESTILO Y CUIDADO</span>
+                        <span class="skill-toggle">+</span>
+                    </button>
+                    <div class="skill-content">
+                        <ul>
+                            <li>Diagnóstico capilar personalizado</li>
+                            <li>Productos premium para cada tipo de pelo</li>
+                            <li>Asesoría de color según tu tono de piel</li>
+                            <li>Resultados brillantes y duraderos</li>
+                            <li>Atención 1 a 1 en ambiente exclusivo</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <hr>
+
+        <section id="intereses">
+            <h3> Mis Intereses</h3>
+            <ul>
+                <li><strong>La salud capilar:</strong> Creemos que un pelo lindo parte desde la raíz</li>
+                <li><strong>El color con personalidad:</strong> Cada tintura, viso o balayage cuenta tu estilo</li>
+                <li><strong>La experiencia premium:</strong> Ambiente dorado, negro y atención 1 a 1</li>
+                <li><strong>Tendencias que duran:</strong> Técnicas actuales pero que cuidan tu pelo</li>
+                <li><strong>Empoderar con tu brillo:</strong> Que salgas del estudio sintiéndote tú, pero mejor</li>
+            </ul>
+        </section>
+        <section id="contacto" class="contacto-section">
+            <h3>Contacto para reclutación</h3>
+            <p>Si tienes una oportunidad o quieres hablar conmigo, envía un mensaje.</p>
+            <form id="contact-form" class="contact-form">
+                <label for="nombre">Nombre</label>
+                <input type="text" id="nombre" name="name" placeholder="Tu nombre" required>
+
+                <label for="email">Correo</label>
+                <input type="email" id="email" name="email" placeholder="tu@email.com" required>
+
+                <label for="mensaje">Mensaje</label>
+                <textarea id="mensaje" name="message" rows="5" placeholder="Escribe tu mensaje para reclutación" required></textarea>
+
+                <button type="submit">Enviar mensaje</button>
+                <p id="form-status" class="form-status" aria-live="polite"></p>
+            </form>
+        </section>
+
+   </main>
+   <footer>
+
+
+<a class="social-link" href="https://wa.me/56991423728" target="_blank" rel="noopener noreferrer">
+  <span class="link-icon" aria-hidden="true">
+    <svg viewBox="0 0 24 24">
+      <path d="M12 2C6.48 2 2 6.02 2 11c0 1.94.57 3.75 1.55 5.28L2 22l5.9-1.54A9.9 9.9 0 0 0 12 20c5.52 0 10-4.02 10-9s-4.48-9-10-9Zm0 16c-1.6 0-3.1-.47-4.38-1.35l-.31-.2-2.62.68.7-2.55-.21-.33A6.9 6.9 0 0 1 5 11c0-3.87 3.13-7 7-7s7 3.13 7 7-3.13 7-7 7Zm3.54-4.46c-.19-.1-1.12-.55-1.29-.61-.17-.06-.29-.1-.41.1-.12.19-.47.61-.58.73-.11.12-.21.13-.4.04-.19-.1-.8-.29-1.52-.93-.56-.5-.93-1.12-1.04-1.31-.11-.19-.01-.29.08-.38.08-.08.19-.21.29-.31.1-.1.13-.17.19-.29.06-.12.03-.23-.01-.33-.04-.1-.41-.97-.56-1.33-.15-.36-.3-.31-.41-.31-.1 0-.22-.01-.34-.01-.12 0-.33.05-.5.23-.17.19-.66.64-.66 1.56s.68 1.81.78 1.93c.1.12 1.34 2.05 3.25 2.87.45.19.8.3 1.07.38.45.14.86.12 1.18.07.36-.05 1.12-.46 1.28-.91.16-.45.16-.84.11-.91-.05-.07-.17-.11-.36-.21Z"/>
+    </svg>
+  </span>
+  <span>WhatsApp</span>
+</a>
+
+
+<a class="social-link" href="https://www.instagram.com/ferestilismo/" target="_blank" rel="noopener noreferrer">
+  <span class="link-icon" aria-hidden="true">
+    <svg viewBox="0 0 24 24">
+      <path d="M7 2C4.24 2 2 4.24 2 7v10c0 2.76 2.24 5 5 5h10c2.76 0 5-2.24 5-5V7c0-2.76-2.24-5-5-5H7Zm10 2c1.65 0 3 1.35 3 3v10c0 1.65-1.35 3-3 3H7c-1.65 0-3-1.35-3-3V7c0-1.65 1.35-3 3-3h10Zm-5 3a5 5 0 1 0 0 10 5 5 0 0 0 0-10Zm0 2a3 3 0 1 1 0 6 3 3 0 0 1 0-6Zm4.5-.75a1.25 1.25 0 1 0 0 2.5 1.25 1.25 0 0 0 0-2.5Z"/>
+    </svg>
+  </span>
+  <span>Instagram</span>
+</a>
+
+        </div>
+        <p class="footer-note">&copy; 2026 - Derechos reservados por Ferestilismo</p>
+</footer>
+<script src="botones.js"></script>
+<script src="email.js"></script>
+</body>
+</html>
